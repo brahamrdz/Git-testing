@@ -4,3 +4,5 @@ git add <file>
 git commit -m "mensaje"
 git restore...
 git diff
+
+git branch
