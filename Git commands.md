@@ -6,3 +6,4 @@ git restore...
 git diff
 
 git branch
+git checkout
