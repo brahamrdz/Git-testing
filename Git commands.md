@@ -1,0 +1,6 @@
+git status
+git log
+git add <file>
+git commit -m "mensaje"
+git restore...
+git diff
