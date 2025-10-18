@@ -212,7 +212,11 @@
       "bases:Create new base": false
     }
   },
+<<<<<<< HEAD
   "active": "5f34a43763216894",
+=======
+  "active": "33926b396e795d69",
+>>>>>>> master
   "lastOpenFiles": [
     "errors.md",
     "convert2md/requirements.txt",
@@ -230,6 +234,19 @@
     "convert2md/myenv/lib/python3.11/site-packages/idna-3.11.dist-info/licenses/LICENSE.md",
     "output.md",
     "git --help.md",
+<<<<<<< HEAD
+=======
+    "devilmanSinopsis_files/伝説のコミックが過激に甦る！『DEVILMAN_crybaby』PV第3弾.youtube",
+    "devilmanSinopsis_files/【Netflixアニメスレート2017】不朽の名作を完全アニメ化！『DEVILMAN_crybaby』予告編.youtube",
+    "devilmanSinopsis_files/『DEVILMAN_crybaby』2018年初春、Netflixで全世界独占配信決定！.youtube",
+    "devilmanSinopsis_files/wikia.php",
+    "devilmanSinopsis_files/tag",
+    "devilmanSinopsis_files/silver-surfer.html",
+    "devilmanSinopsis_files/search-insights@2.2.1",
+    "devilmanSinopsis_files/sdk.js",
+    "devilmanSinopsis_files/sdk-cross-domain.js",
+    "devilmanSinopsis_files/scout.js",
+>>>>>>> master
     "devilmanSinopsis_files/powered_by_logo.svg",
     "devilmanSinopsis_files/fandom-app-icon.png",
     "devilmanSinopsis_files/Site-logo.png",
@@ -242,6 +259,13 @@
     "devilmanSinopsis_files/Crybaby_Poster.jpg",
     "Sinopsis.md",
     "Devilman Crybaby.md",
+<<<<<<< HEAD
+=======
+    "errors.md",
+    "convert2md/output/devilman.fandom.com_wiki_Devilman.md",
+    "convert2md/myenv/lib/python3.11/site-packages/soupsieve-2.8.dist-info/licenses/LICENSE.md",
+    "convert2md/myenv/lib/python3.11/site-packages/idna-3.11.dist-info/licenses/LICENSE.md",
+>>>>>>> master
     "Git commands.md",
     "git checkout.md",
     "Welcome.md"
